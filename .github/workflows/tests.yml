@@ -11,7 +11,7 @@ jobs:
       JEKYLL_ENV: production
     steps:
       - name: Set up Git repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up Homebrew
         id: setup-homebrew
@@ -32,7 +32,7 @@ jobs:
           bundler-cache: true
 
       - name: Cache HTML Proofer
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: tmp/.htmlproofer
           key: ${{ runner.os }}-htmlproofer
